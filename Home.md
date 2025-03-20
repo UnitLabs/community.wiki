@@ -10,7 +10,7 @@ Unit является Sandbox сервером с координальными �
   * Чем можно заняться
   * Администрирование
   * [Правила](https://github.com/UnitLabs/community/wiki/Rules)
-  * В случае обновления игры
+  * [В случае обновления игры](https://github.com/UnitLabs/community/wiki/GModUpdate)
 
 * Внутриигровой контент
   * Магазин
