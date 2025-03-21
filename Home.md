@@ -8,7 +8,7 @@ Unit является Sandbox сервером с координальными �
 * Рекомендуется для чтения
   * FAQ
   * Чем можно заняться
-  * Администрирование
+  * [Администрирование](https://github.com/UnitLabs/community/wiki/Administration)
   * [Правила](https://github.com/UnitLabs/community/wiki/Rules)
   * [В случае обновления игры](https://github.com/UnitLabs/community/wiki/GModUpdate)
 
