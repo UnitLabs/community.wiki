@@ -1,7 +1,7 @@
 # [Unit!](https://github.com/UnitLabs/community/wiki) 
 
 * Рекомендуется для чтения
-  * FAQ
+  * [FAQ](https://github.com/UnitLabs/community/wiki/FAQ)
   * Чем можно заняться
   * [Администрирование](https://github.com/UnitLabs/community/wiki/Administration)
   * [Правила](https://github.com/UnitLabs/community/wiki/Rules)
