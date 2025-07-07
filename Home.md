@@ -13,6 +13,7 @@ Unit является Sandbox сервером с координальными �
   * [В случае обновления игры](https://github.com/UnitLabs/community/wiki/GModUpdate)
 
 * Внутриигровой контент
+  * [Artboard](https://github.com/UnitLabs/community/wiki/Guide_Artboard)
   * Магазин
   * Механики
   * Достижения
