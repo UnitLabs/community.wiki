@@ -9,3 +9,4 @@
 
 * Уникальное
   * [Lua](https://github.com/UnitLabs/community/wiki/Lua)
+  * [Expression2](https://github.com/UnitLabs/community/wiki/Unit's-Expression2)
