@@ -17,3 +17,4 @@ Unit является Sandbox сервером с координальными �
   * Магазин
   * Механики
   * Достижения
+  * [Expression2](https://github.com/UnitLabs/community/wiki/Unit's-Expression2)
