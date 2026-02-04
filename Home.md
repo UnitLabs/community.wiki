@@ -1,20 +1,11 @@
 # Unit!
 
 Добро пожаловать в главное Wiki! \
-Unit является Sandbox сервером с координальными изменениями в Lua части кода игры и своими механиками. 
+Unit! является Sandbox сервером с большими изменениями в коде игры и своими механиками. 
 
 ## С чего начать? 
+Воспользуйтесь панелью справа для навигации. Самые полезные ссылки привидены ниже:
 
-* Рекомендуется для чтения
-  * [FAQ](https://github.com/UnitLabs/community/wiki/FAQ)
-  * [Discord](https://github.com/UnitLabs/community/wiki/Discord)
-  * [Администрирование](https://github.com/UnitLabs/community/wiki/Administration)
-  * [Правила](https://github.com/UnitLabs/community/wiki/Rules)
-  * [В случае обновления игры](https://github.com/UnitLabs/community/wiki/GModUpdate)
-
-* Внутриигровой контент
-  * [Artboard](https://github.com/UnitLabs/community/wiki/Guide_Artboard)
-  * Магазин
-  * Механики
-  * Достижения
-  * [Expression2](https://github.com/UnitLabs/community/wiki/Unit's-Expression2)
+**[Discord](https://github.com/UnitLabs/community/wiki/Discord)
+[Правила](https://github.com/UnitLabs/community/wiki/Rules)
+[FAQ](https://github.com/UnitLabs/community/wiki/FAQ)**
