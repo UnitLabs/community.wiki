@@ -1,12 +1,16 @@
 # [Unit!](https://github.com/UnitLabs/community/wiki) 
 
-* Рекомендуется для чтения
-  * [FAQ](https://github.com/UnitLabs/community/wiki/FAQ)
-  * [Discord](https://github.com/UnitLabs/community/wiki/Discord)
-  * [Администрирование](https://github.com/UnitLabs/community/wiki/Administration)
-  * [Правила](https://github.com/UnitLabs/community/wiki/Rules)
-  * [В случае обновления игры](https://github.com/UnitLabs/community/wiki/GModUpdate)
+### Основной контент
+* [Правила](https://github.com/UnitLabs/community/wiki/Rules)
+* [Discord](https://github.com/UnitLabs/community/wiki/Discord)
+* [FAQ](https://github.com/UnitLabs/community/wiki/FAQ)
 
-* Уникальное
-  * [Lua](https://github.com/UnitLabs/community/wiki/Lua)
-  * [Expression2](https://github.com/UnitLabs/community/wiki/Unit's-Expression2)
+### Полезная информация
+* [Сообщить об ошибке](https://github.com/UnitLabs/community/wiki/GModUpdate)
+* [Система администрирования](https://github.com/UnitLabs/community/wiki/Adequad)
+* [Для администраторов](https://github.com/UnitLabs/community/wiki/Administration)
+
+### Внутриигровой контент
+* [Artboard](https://github.com/UnitLabs/community/wiki/Guide_Artboard)
+* [Expression2](https://github.com/UnitLabs/community/wiki/Unit's-Expression2)
+* [Lua](https://github.com/UnitLabs/community/wiki/Lua)
